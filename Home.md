@@ -10,8 +10,8 @@
 * VeteranROF=.20		; rate of fire BONUS when unit is a veteran
 
 
-; Crate Powerups
-[Powerups]
+; Crate Powerups (When crates are enabled)
+* [Powerups]
 * Armor=1,ARMOR,2.0		; armor of nearby objects increased (armor multiplier)
 * Cloak=1,CLOAK			; enable cloaking on nearby objects
 * Darkness=0,SHROUDX		; cloak entire radar map
