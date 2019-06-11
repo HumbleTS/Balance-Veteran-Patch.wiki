@@ -51,7 +51,7 @@
 #  ![Jump Jet](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/jjeticon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health
+*  Veteran Upgrade 2: +20% Health +20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -77,7 +77,7 @@
 #  ![Titan](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/mmchicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Strength
+*  Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -88,7 +88,7 @@
 #  ![Hover MLRS](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/hovricon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Strength
+*  Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -108,7 +108,7 @@
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Health
-*  Veteran Upgrade 2: Auto Heal to 50% Health
+*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage + 20% Range
 
 ***
 
@@ -119,7 +119,7 @@
 #  ![Mammoth MKII](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/hmecicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Health
-*  Veteran Upgrade 2: +20% Speed
+*  Veteran Upgrade 2: +20% Speed + 50% Damage (So it can 1 shot a slightly damaged titan, but not a full health one)
 
 ***
 
@@ -130,7 +130,7 @@
 #  ![Orca Fighter](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/orcaicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health
+*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
 
 ***
 
@@ -141,7 +141,7 @@
 #  ![Orca Bomber](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/obmbicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health
+*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
 
 ***
 
