@@ -1,4 +1,4 @@
-Units must kill 3x their cost value to get an upgrade.  There are a total of two upgrades per unit.
+Units must kill 3x their cost value to get an upgrade.  There are a total of two upgrades per unit.  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
 ***
 
