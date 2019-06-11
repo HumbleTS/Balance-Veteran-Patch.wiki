@@ -124,7 +124,10 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Health
 *  Veteran Upgrade 2: +20% Speed + 50% Damage (So it can 1 shot a slightly damaged titan, but not a full health one)
-
+### * Balance:
+Primary=MechRailgun (Was MammothTusk)
+Secondary=MammothTusk (Was MechRailgun)
+*  Notes: Swapping primary and secondary weapon fixes a long-known glitch in the MKII where it would shoot something once, then when trying to pick it up and shoot again it walks for no reason.  This glitch was caused because the anti-air weapon was set to primary and had less range than the Railgun.  This glitch could be countered by using the Stop key, but did not consistently work in online play and was less usable the greater the lag in the game was.  This change affects nothing other than fixing this glitch.
 ***
 
 
