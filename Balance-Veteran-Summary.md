@@ -436,7 +436,7 @@ Turret=Yes (Was no)
 
 ***
 
-## IonStorm:
+## IonStorm (When enabled by host):
 *  Notes:  Fixed error in IonStorm coding that made it do wrong damage amounts to certain armor types.  It can be verified that it was a typo/error by Westwood in the 2.03 patch, because their comments show what they meant to do, and they got the armor type orders backward.  Essentially IonStorm used to pummel NOD more than GDI since the error.
 ***
 
