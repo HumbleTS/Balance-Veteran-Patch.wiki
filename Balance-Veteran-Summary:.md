@@ -64,9 +64,9 @@
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
-* Damage=16 (was 40, read below)
-* Burst=3 (Three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.)
-* Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered.
+* Damage=16 (was 40)
+* Burst=3
+* Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
 
@@ -97,7 +97,10 @@
 ### * Veteran:
 *  Veteran Upgrade 1: Heals in tiberium
 *  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
-* Notes: It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
+### * Balance:
+* ThreatAvoidanceCoefficient=0.00 (Was 0.65)
+* MovementZone=Destroyer (Was Crusher)
+* Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
 
@@ -142,16 +145,277 @@
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+### * Balance:
+* Damage to Concrete armor type (concrete walls and deployed tick tanks) was changed to be the same as it is to Heavy armor type.  This fixes the issue of one bomber pass completely pummeling a deployed tick tank.
 
 ***
 
 
 ***
 
-## Upgrade Center:
+## Gate A/B:
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nga2icon.jpg)
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/ngaticon.jpg)
+### * Balance:
+*  DeployTime=0.022 (Was 0.044)
+*  GateCloseDelay=0.044 (Was .2)
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.## Upgrade Center:
+
+***
+
+
+***
+
 #  ![Upgrade Center](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/plugicon.jpg)
 ### * Balance:
 * No longer have to keep tech center to make seeker/Ion upgrades.  After teching, tech can be sold, and upgrade center/upgrades can be made.
 * Hunter-Seeker / Ion cannon are rarely used in Pro games.  They are usually only used when one side is significantly ahead, or when one team is significantly higher skill-level.  Goal is to make these upgrades slightly more common in Pro match-ups and not just 'troll' games.
 ***
+
+***
+
+
+***
+
+# NOD:
+
+***
+
+
+***
+## Light Infantry:
+#  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Rocket Infantry:
+#  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Cyborg:
+#  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Buggy:
+#  ![Buggy](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bggyicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+### * Balance (Only while deployed):
+* Damage: 13 (Was 40)
+* Burst: 2
+* Rate of Fire: 25 (was 55)
+* Notes: Decreased damage and added Burst of 2 and increased Rate of Fire.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.
+
+***
+
+
+***
+
+## Bike:
+#  ![Bike](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cyclicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Tick Tank:
+#  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/tickicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+### * Balance (Only while deployed):
+* Strength=450 (Was 350)
+* Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Strength buff while deployed makes it slighty stronger than a titan (it is slightly weaker than a titan when not deployed), thus making a point in deploying it.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.  Purpose is to make it worth deploying tick tanks in Pro matches (Other than the sole purpose of being good Vs. the MKII Railgun weapon).
+
+***
+
+
+***
+
+## Artillery:
+#  ![Artillery](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/artyicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+***
+
+## Devil's Tongue:
+#  ![Devil's Tongue](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/subticon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: Game is hard-coded so unit cannot receive upgrade.
+*  Veteran Upgrade 2: Game is hard-coded so unit cannot receive upgrade.
+
+***
+
+
+***
+
+## Stealth Tank:
+#  ![Stealth Tank](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/stnkicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+### * Balance:
+* Strength=230 (Was 180)
+* Armour=wood (Was light)
+* CloakingSpeed=3 (Was 5)
+Turret=Yes (Was no)
+* Notes: Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
+
+***
+
+
+***
+
+##  Harvester:
+#  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: Heals in tiberium
+*  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
+### * Balance:
+* ThreatAvoidanceCoefficient=0.00 (Was 0.65)
+* MovementZone=Destroyer (Was Crusher)
+* Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
+
+***
+
+
+***
+
+## Harpy:
+#  ![Harpy](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/apchicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Banshee:
+#  ![Banshee](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/proicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+## Pavement:
+#  ![Pavement](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/paveicon.jpg)
+### * Balance:
+* Adjacent=5 (Was 3)
+* Notes: Pavement can now be placed a little further away from building structures, to hopefully entice users to use it more.  It can be used to place between Refineries and Tiberium, or used to trap Subs.
+
+***
+
+
+***
+
+## Obelisk of Light:
+#  ![Obelisk of Light](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/obliicon.jpg)
+### * Balance:
+* Armor=Heavy (Was wood)
+* Strength=600 (Was 400)
+* Rate of Fire=46 (Was 120)
+* Notes: Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
+
+***
+
+
+***
+
+## Subterranean APC:
+#  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
+### * Balance:
+* Strength=210 (Was 175)
+* Notes: Slightly increased strength so MKII can barely not one-shot it.  Goal is to hopefully make it slightly easier to save APC/Cyborg Commando combo and some-what make up for how Over-Powered the Carryall/MKII combo is.
+
+***
+
+
+***
+
+## Tiberium Waste Facility:
+#  ![Tiberium Waste Facility](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/wasticon.jpg)
+### * Balance:
+* Strength=1200 (Was 400)
+* Notes: Increased Strength so building will not die to only 1 bomber with 2 passes.
+
+
+***
+
+
+***
+
+## Gate A/B:
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nga2icon.jpg)
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/ngaticon.jpg)
+### * Balance:
+*  DeployTime=0.022 (Was 0.044)
+*  GateCloseDelay=0.044 (Was .2)
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
+
+***
+
+
+***
+
+## Rocket Infantry:
+#  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+
+***
+
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
