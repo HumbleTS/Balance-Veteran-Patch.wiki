@@ -62,11 +62,11 @@
 #  ![Wolverine](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/smchicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health
+*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 * Damage=16 (was 40, read below)
 * Burst=3 (Three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.)
-* Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered.
+* Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered.
 
 ***
 
