@@ -221,6 +221,10 @@
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+### * Balance:
+*  Damage=13 (Was 10)
+*  Range=4 (Was 4)
+*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
 
@@ -249,7 +253,7 @@
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
-### * Balance (Only while deployed):
+### * Balance:
 *  Damage: 13 (Was 40)
 *  Burst: 2
 *  Rate of Fire: 25 (was 55)
@@ -414,17 +418,6 @@ Turret=Yes (Was no)
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
 *  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
-
-***
-
-
-***
-
-## Rocket Infantry:
-#  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
-### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
