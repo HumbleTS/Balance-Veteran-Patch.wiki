@@ -180,7 +180,7 @@
 #  ![Upgrade Center](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/plugicon.jpg)
 ### * Balance:
 * No longer have to keep tech center to make seeker/Ion upgrades.  After teching, tech can be sold, and upgrade center/upgrades can be made.
-* Hunter-Seeker / Ion cannon are rarely used in Pro games.  They are usually only used when one side is significantly ahead, or when one team is significantly higher skill-level.  Goal is to make these upgrades slightly more common in Pro match-ups and not just 'troll' games.
+* Notes: Hunter-Seeker / Ion cannon are rarely used in Pro games.  They are usually only used when one side is significantly ahead, or when one team is a significantly higher skill-level.  The goal is to make these upgrades slightly more common in Pro match-ups and not just 'troll' games.
 ***
 
 ***
