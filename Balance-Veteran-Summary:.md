@@ -13,8 +13,8 @@
 ## Medic:
 #  ![Medic](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1:
-*  Veteran Upgrade 2:
+*  Veteran Upgrade 1: Unit does not deal damage, and cannot upgrade.
+*  Veteran Upgrade 2: Unit does not deal damage, and cannot upgrade.
 ### * Balance:
 * Burst=2 (Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
 * Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
