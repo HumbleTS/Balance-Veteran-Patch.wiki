@@ -38,9 +38,9 @@
 *  Veteran Upgrade 1: Unit does not deal damage and cannot upgrade.
 *  Veteran Upgrade 2: Unit does not deal damage and cannot upgrade.
 ### * Balance:
-* Burst=2 (Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
-* Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
-* Notes: Unit is very, very rarely used in pro games.  Unit is hard to micro-control and does not automatically 'stay with the pack' when guarding infantry unless manually micro-controlled.  Unit is not worth it's cost in almost all applications.  Goal is to make it worth its cost and the micro required to properly use the unit so that it will be used more often in pro games and not be such a worthless and neglected unit.
+*  Burst=2 (Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
+*  Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
+*  Notes: Unit is very, very rarely used in pro games.  Unit is hard to micro-control and does not automatically 'stay with the pack' when guarding infantry unless manually micro-controlled.  Unit is not worth it's cost in almost all applications.  Goal is to make it worth its cost and the micro required to properly use the unit so that it will be used more often in pro games and not be such a worthless and neglected unit.
 
 ***
 
@@ -64,9 +64,9 @@
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
-* Damage=16 (was 40)
-* Burst=3
-* Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
+*  Damage=16 (was 40)
+*  Burst=3
+*  Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
 
@@ -98,9 +98,9 @@
 *  Veteran Upgrade 1: Heals in tiberium
 *  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
 ### * Balance:
-* ThreatAvoidanceCoefficient=0.00 (Was 0.65)
-* MovementZone=Destroyer (Was Crusher)
-* Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
+*  ThreatAvoidanceCoefficient=0.00 (Was 0.65)
+*  MovementZone=Destroyer (Was Crusher)
+*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
 
@@ -153,9 +153,20 @@
 
 ***
 
+## Pavement:
+#  ![Pavement](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/paveicon.jpg)
+### * Balance:
+* Adjacent=5 (Was 3)
+* Notes: Pavement can now be placed a little further away from building structures, to hopefully entice users to use it more.  It can be used to place between Refineries and Tiberium, or used to trap Subs.
+
+***
+
+
+***
+
 ## Gate A/B:
-#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nga2icon.jpg)
-#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/ngaticon.jpg)
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gat2icon.jpg)
+#  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gateicon.jpg)
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
@@ -184,7 +195,7 @@
 
 ***
 ## Light Infantry:
-#  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
+#  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
@@ -216,16 +227,33 @@
 
 ***
 
+## Cyborg Commando:
+#  ![Cyborg Commando](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybcicon.jpg)
+### * Veteran:
+*  Veteran Upgrade 1: +20% Damage
+*  Veteran Upgrade 2: +20% Health + 20% Range + 50% Damage (+70% Damage total)
+### * Balance:
+*  Speed=35 (Was 70)
+*  Proximity=No (Was Yes)
+* Ranged=No (Was Yes)
+* Acceleration=12 (Was 3)
+*  Notes: Since the Rate of Fire is the same, it gets the same amount of shots off as it would by default.  The edits make it more accurate Vs. moving targets (Like Q-Walking Titans).  The default Cyborg Commando could be defeated by two Titans that were Q-ing, now it requires 3.  Damage Vs. stationary targets or targets running directly away from it (Like a Ghost Stalker) are not affected.  The first Veteran upgrade is Damage increase instead of the MKII's Health increase, because the Cyborg Commando is more frequently used as a 'kamikaze' unit, and is a lot harder to save.  The goal is to make it more useful until it actually gets the second upgrade (and becomes a Star unit), in which it would be much more worth saving.  Since the MKII is so much stronger and easier to save, we felt an initial Damage upgrade suited it better than a Health upgrade.
+
+***
+
+
+***
+
 ## Buggy:
 #  ![Buggy](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bggyicon.jpg)
 ### * Veteran:
 *  Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance (Only while deployed):
-* Damage: 13 (Was 40)
-* Burst: 2
-* Rate of Fire: 25 (was 55)
-* Notes: Decreased damage and added Burst of 2 and increased Rate of Fire.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.
+*  Damage: 13 (Was 40)
+*  Burst: 2
+*  Rate of Fire: 25 (was 55)
+*  Notes: Decreased damage and added Burst of 2 and increased Rate of Fire.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.
 
 ***
 
@@ -310,11 +338,26 @@ Turret=Yes (Was no)
 
 ***
 
-## Harpy:
-#  ![Harpy](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/apchicon.jpg)
+##  Harvester:
+#  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
 ### * Veteran:
+*  Veteran Upgrade 1: Heals in tiberium
+*  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
+### * Balance:
+* ThreatAvoidanceCoefficient=0.00 (Was 0.65)
+* MovementZone=Destroyer (Was Crusher)
+* Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
+
+***
+
+
+***
+
+## Weed Eater:
+#  ![Weed Eater](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/weedicon.jpg)
+### * Balance:
 *  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.
 
 ***
 
