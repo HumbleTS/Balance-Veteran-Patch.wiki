@@ -38,7 +38,7 @@
 *  Veteran Upgrade 1: Unit does not deal damage and cannot upgrade.
 *  Veteran Upgrade 2: Unit does not deal damage and cannot upgrade.
 ### * Balance:
-*  Burst=2 (Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
+*  Burst=2 (Was 0.  Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
 *  Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
 *  Notes: Unit is very, very rarely used in pro games.  Unit is hard to micro-control and does not automatically 'stay with the pack' when guarding infantry unless manually micro-controlled.  Unit is not worth it's cost in almost all applications.  Goal is to make it worth its cost and the micro required to properly use the unit so that it will be used more often in pro games and not be such a worthless and neglected unit.
 
@@ -65,7 +65,7 @@
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage=16 (was 40)
-*  Burst=3
+*  Burst=3 (Was 0)
 *  Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
@@ -255,7 +255,7 @@
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage: 13 (Was 40)
-*  Burst: 2
+*  Burst: 2 (Was 0)
 *  Rate of Fire: 25 (was 55)
 *  Notes: Decreased damage and added Burst of 2 and increased Rate of Fire.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.
 
