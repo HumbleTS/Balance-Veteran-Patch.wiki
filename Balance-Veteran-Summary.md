@@ -419,7 +419,7 @@ Turret=Yes (Was no)
 #  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nga2icon.jpg)
 #  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/ngaticon.jpg)
 ### * Balance:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)DeployTime=0.022 (Was 0.044)
+*  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
 *  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
 
