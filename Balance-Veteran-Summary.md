@@ -34,7 +34,7 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ***
 
 ## Medic:
-#  ![Medic](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/mediicon.jpg)
+#  ![Medic](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/mediicon.jpeg)
 ### * Veteran:
 *  Veteran Upgrade 1: Unit does not deal damage and cannot upgrade.
 *  Veteran Upgrade 2: Unit does not deal damage and cannot upgrade.
