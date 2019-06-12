@@ -174,13 +174,13 @@ Secondary=MammothTusk (Was MechRailgun)
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
-*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.## Upgrade Center:
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
 
 ***
 
 
 ***
-
+## Upgrade Center:
 #  ![Upgrade Center](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/plugicon.jpg)
 ### * Balance:
 * No longer have to keep tech center to make seeker/Ion upgrades.  After teching, tech can be sold, and upgrade center/upgrades can be made.
