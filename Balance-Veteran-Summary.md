@@ -1,4 +1,4 @@
-# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch
+# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 
 
 Units must kill 3x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 6x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
