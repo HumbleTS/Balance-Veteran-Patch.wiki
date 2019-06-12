@@ -242,7 +242,7 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 50% Damage (+70% Damage total)
-### * Balance:
+### * Balance (Weapon):
 *  Speed=35 (Was 70)
 *  Proximity=No (Was Yes)
 * Ranged=No (Was Yes)
