@@ -1,5 +1,5 @@
-2.41: Reduced cyborg weapon buff from 15 to 13 (10 is original)
-2.42: Fixed error with harpy, and double checked all units for similar errors.
-2.43: Changed Stealth Tank Strength from 260 to 230 (180 is default), Armour type from Light to Wood (Light is default) (these make it match MLRS values, and nerf it from last Vet. version a bit).  Changed Rate Of Turn from 12 back to default of 5.  Changed CloakingSpeed from 1 to 3 (Default was 5, very slow), so it won't be able to un-stealth as fast as previous version, but is not as bad as default.
-2.44: Removed Rocket Bridge Buff, which in some instances was allowing rockets to do slightly more damage than usual.
-2.45: Increased Laser Fence Post 'adjacent' build range a little, so it can be placed further from buildings.  Changed Cyborg Commando Upgrade 1 to Self_Heal (instead of +20% Damage).  
+* 2.41: Reduced cyborg weapon buff from 15 to 13 (10 is original)
+* 2.42: Fixed error with harpy, and double checked all units for similar errors.
+* 2.43: Changed Stealth Tank Strength from 260 to 230 (180 is default), Armour type from Light to Wood (Light is default) (these make it match MLRS values, and nerf it from last Vet. version a bit).  Changed Rate Of Turn from 12 back to default of 5.  Changed CloakingSpeed from 1 to 3 (Default was 5, very slow), so it won't be able to un-stealth as fast as previous version, but is not as bad as default.
+* 2.44: Removed Rocket Bridge Buff, which in some instances was allowing rockets to do slightly more damage than usual.
+* 2.45: Increased Laser Fence Post 'adjacent' build range a little, so it can be placed further from buildings.  Changed Cyborg Commando Upgrade 1 to Self_Heal (instead of +20% Damage).  
