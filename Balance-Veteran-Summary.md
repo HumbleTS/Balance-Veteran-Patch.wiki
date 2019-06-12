@@ -14,7 +14,7 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
+*  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.jpeg)Veteran Upgrade 1: +20% Damage
 *  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
