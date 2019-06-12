@@ -61,6 +61,17 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 
 ***
 
+## Ghost Stalker:
+#  ![Ghost Stalker](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gosticon.gif)
+### * Veteran:
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Self_Heal (to 50%)
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 20% Range + 20% Damage
+
+***
+
+
+***
+
 ## Wolverine:
 #  ![Wolverine](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/smchicon.jpg)
 ### * Veteran:
@@ -226,7 +237,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +Self_Heal (to 50%) + 20% Range + 20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +Self_Heal (to 50%) + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage=13 (Was 10)
 *  Range=5 (Was 4)
