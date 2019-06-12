@@ -1,3 +1,5 @@
+;Vet
+
 [CnCNet]
 Author=Humble/Skylegend/Xme
 Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-Summary
