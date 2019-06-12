@@ -14,8 +14,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
 ### * Veteran:
-*  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.jpeg)Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -25,8 +25,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Disc Thrower:
 #  ![Disc Thrower](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e2icon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -36,8 +36,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Medic:
 #  ![Medic](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/mediicon.jpeg)
 ### * Veteran:
-*  Veteran Upgrade 1: Unit does not deal damage and cannot upgrade.
-*  Veteran Upgrade 2: Unit does not deal damage and cannot upgrade.
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Unit does not deal damage and cannot upgrade.
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Unit does not deal damage and cannot upgrade.
 ### * Balance:
 *  Burst=2 (Was 0.  Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
 *  Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
@@ -51,8 +51,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Jump Jet:
 #  ![Jump Jet](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/jjeticon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health +20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health +20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -62,8 +62,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Wolverine:
 #  ![Wolverine](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/smchicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage=16 (was 40)
 *  Burst=3 (Was 0)
@@ -77,8 +77,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Titan:
 #  ![Titan](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/mmchicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -88,16 +88,16 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Hover MLRS:
 #  ![Hover MLRS](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/hovricon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Strength + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
 ##  Harvester:
 #  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: Heals in tiberium
-*  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
 ### * Balance:
 *  ThreatAvoidanceCoefficient=0.00 (Was 0.65)
 *  MovementZone=Destroyer (Was Crusher)
@@ -111,8 +111,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ##  Disruptor:
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Health
-*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage + 20% Range
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage + 20% Range
 
 ***
 
@@ -122,8 +122,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Mammoth MKII:
 #  ![Mammoth MKII](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/hmecicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Health
-*  Veteran Upgrade 2: +20% Speed + 50% Damage (So it can 1 shot a slightly damaged titan, but not a full health one)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 50% Damage (So it can 1 shot a slightly damaged titan, but not a full health one)
 ### * Balance:
 Primary=MechRailgun (Was MammothTusk)
 Secondary=MammothTusk (Was MechRailgun)
@@ -136,8 +136,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Orca Fighter:
 #  ![Orca Fighter](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/orcaicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
 
 ***
 
@@ -147,8 +147,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Orca Bomber:
 #  ![Orca Bomber](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/obmbicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
 ### * Balance:
 * Damage to Concrete armor type (concrete walls and deployed tick tanks) was changed to be the same as it is to Heavy armor type.  This fixes the issue of one bomber pass completely pummeling a deployed tick tank.
 
@@ -201,8 +201,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -212,8 +212,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Rocket Infantry:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -223,8 +223,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Cyborg:
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage=13 (Was 10)
 *  Range=4 (Was 4)
@@ -238,8 +238,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Cyborg Commando:
 #  ![Cyborg Commando](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybcicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 50% Damage (+70% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 50% Damage (+70% Damage total)
 ### * Balance:
 *  Speed=35 (Was 70)
 *  Proximity=No (Was Yes)
@@ -255,8 +255,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Buggy:
 #  ![Buggy](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bggyicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage: 13 (Was 40)
 *  Burst: 2 (Was 0)
@@ -271,8 +271,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Bike:
 #  ![Bike](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cyclicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -282,8 +282,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Tick Tank:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/tickicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance (Only while deployed):
 * Strength=450 (Was 350)
 * Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Strength buff while deployed makes it slighty stronger than a titan (it is slightly weaker than a titan when not deployed), thus making a point in deploying it.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.  Purpose is to make it worth deploying tick tanks in Pro matches (Other than the sole purpose of being good Vs. the MKII Railgun weapon).
@@ -296,8 +296,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Artillery:
 #  ![Artillery](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/artyicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 
 ***
 
@@ -306,8 +306,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Devil's Tongue:
 #  ![Devil's Tongue](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/subticon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: Game is hard-coded so unit cannot receive upgrade.
-*  Veteran Upgrade 2: Game is hard-coded so unit cannot receive upgrade.
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Game is hard-coded so unit cannot receive upgrade.
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit cannot receive upgrade.
 
 ***
 
@@ -317,8 +317,8 @@ Secondary=MammothTusk (Was MechRailgun)
 ## Stealth Tank:
 #  ![Stealth Tank](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/stnkicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 * Strength=230 (Was 180)
 * Armour=wood (Was light)
@@ -334,8 +334,8 @@ Turret=Yes (Was no)
 ##  Harvester:
 #  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: Heals in tiberium
-*  Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
 ### * Balance:
 * ThreatAvoidanceCoefficient=0.00 (Was 0.65)
 * MovementZone=Destroyer (Was Crusher)
@@ -349,8 +349,8 @@ Turret=Yes (Was no)
 ## Weed Eater:
 #  ![Weed Eater](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/weedicon.jpg)
 ### * Balance:
-*  Veteran Upgrade 1: +20% Damage
-*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Weed Eater can only get one upgrade (like Harvester).
 
 ***
 
@@ -360,8 +360,8 @@ Turret=Yes (Was no)
 ## Banshee:
 #  ![Banshee](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/proicon.jpg)
 ### * Veteran:
-*  Veteran Upgrade 1: +20% Damage
-*  Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Damage (+40% Damage total)
 
 ***
 
@@ -419,7 +419,7 @@ Turret=Yes (Was no)
 #  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nga2icon.jpg)
 #  ![Gate A/B](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/ngaticon.jpg)
 ### * Balance:
-*  DeployTime=0.022 (Was 0.044)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
 *  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
 
