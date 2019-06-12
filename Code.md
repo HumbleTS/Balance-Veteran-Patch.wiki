@@ -1,4 +1,4 @@
-`;Vet
+;Vet
 
 [CnCNet]
 Author=Humble/Skylegend/Xme
@@ -667,4 +667,3 @@ Acceleration=12		; default was 3 (improve accuracy on moving targets)
 [ORCAHE]
 Verses=200%,90%,75%,32%,32%	;  Verses = damage value verses various armor types (as percentage of full damage)... ; - vs- none, wood (buildings), light armor, heavy armor, concrete
 				; was 100% vs concrete, too overpowered vs deployed Tick Tank (Armor=Concrete)
-`
