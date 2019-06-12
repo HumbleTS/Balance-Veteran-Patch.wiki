@@ -1,6 +1,6 @@
 # ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch
 
-Units must kill 3x their cost value to get an upgrade.  There are a total of two upgrades per unit.  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
+Units must kill 3x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 6x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
 ***
 
@@ -125,11 +125,11 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 #  ![Mammoth MKII](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/hmecicon.jpg)
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 50% Damage (So it can 1 shot a slightly damaged titan, but not a full health one)
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 50% Damage + 20% Range (So it can 1 shot a slightly damaged titan, but not a full health one)
 ### * Balance:
 *  Primary=MechRailgun (Was MammothTusk)
 *  Secondary=MammothTusk (Was MechRailgun)
-*  Notes: Swapping primary and secondary weapon fixes a long-known glitch in the MKII where it would shoot something once, then when trying to pick it up and shoot again it walks for no reason.  This glitch was caused because the anti-air weapon was set to primary and had less range than the Railgun.  This glitch could be countered by using the Stop key, but did not consistently work in online play and was less usable the greater the lag in the game was.  This change affects nothing other than fixing this glitch.
+*  Notes: Swapping primary and secondary weapon fixes a long-known glitch in the MKII where it would shoot something once, then when trying to pick it up and shoot again it would walk for no reason.  This glitch was caused because the anti-air weapon was set to primary and had less range than the Railgun.  This glitch could be countered by using the Stop key, but did not consistently work in online play and was less usable the greater the lag in the game was.  This change affects nothing other than fixing this glitch.
 ***
 
 
@@ -226,10 +226,10 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +Self_Heal (to 50%) + 20% Range + 20% Damage
 ### * Balance:
 *  Damage=13 (Was 10)
-*  Range=4 (Was 4)
+*  Range=5 (Was 4)
 *  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
@@ -240,13 +240,13 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 ## Cyborg Commando:
 #  ![Cyborg Commando](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybcicon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 50% Damage (+70% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Self_Heals (to 50%)
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 20% Range + 50% Damage
 ### * Balance (Weapon):
 *  Speed=35 (Was 70)
 *  Proximity=No (Was Yes)
-* Ranged=No (Was Yes)
-* Acceleration=12 (Was 3)
+*  Ranged=No (Was Yes)
+*  Acceleration=12 (Was 3)
 *  Notes: Since the Rate of Fire is the same, it gets the same amount of shots off as it would by default.  The edits make it more accurate Vs. moving targets (Like Q-Walking Titans).  The default Cyborg Commando could be defeated by two Titans that were Q-ing, now it requires 3.  Damage Vs. stationary targets or targets running directly away from it (Like a Ghost Stalker) are not affected.  The first Veteran upgrade is Damage increase instead of the MKII's Health increase, because the Cyborg Commando is more frequently used as a 'kamikaze' unit, and is a lot harder to save.  The goal is to make it more useful until it actually gets the second upgrade (and becomes a Star unit), in which it would be much more worth saving.  Since the MKII is so much stronger and easier to save, we felt an initial Damage upgrade suited it better than a Health upgrade.
 
 ***
@@ -261,9 +261,8 @@ Units must kill 3x their cost value to get an upgrade.  There are a total of two
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
 *  Damage: 13 (Was 40)
-*  Burst: 2 (Was 0)
-*  Rate of Fire: 25 (was 55)
-*  Notes: Decreased damage and added Burst of 2 and increased Rate of Fire.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.
+*  Burst: 3 (Was 0)
+*  Notes: Decreased damage and added Burst of 3.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.  Even though it is good at scouting, it at least now is some-what effective helping Vs. infantry.
 
 ***
 
@@ -333,6 +332,17 @@ Turret=Yes (Was no)
 
 ***
 
+## Subterranean APC:
+#  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
+### * Balance:
+* Strength=210 (Was 175)
+* Notes: Slightly increased strength so MKII can barely not one-shot it.  Goal is to hopefully make it slightly easier to save APC/Cyborg Commando combo and some-what make up for how Over-Powered the Carryall/MKII combo is.
+
+***
+
+
+***
+
 ##  Harvester:
 #  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
 ### * Veteran:
@@ -385,20 +395,9 @@ Turret=Yes (Was no)
 #  ![Obelisk of Light](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/obliicon.jpg)
 ### * Balance:
 * Armor=Heavy (Was wood)
-* Strength=600 (Was 400)
+* Strength=600 (Was 725, decreased to compensate for new armor type.)
 * Rate of Fire=46 (Was 120)
 * Notes: Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
-
-***
-
-
-***
-
-## Subterranean APC:
-#  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
-### * Balance:
-* Strength=210 (Was 175)
-* Notes: Slightly increased strength so MKII can barely not one-shot it.  Goal is to hopefully make it slightly easier to save APC/Cyborg Commando combo and some-what make up for how Over-Powered the Carryall/MKII combo is.
 
 ***
 
@@ -408,9 +407,19 @@ Turret=Yes (Was no)
 ## Tiberium Waste Facility:
 #  ![Tiberium Waste Facility](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/wasticon.jpg)
 ### * Balance:
-* Strength=1200 (Was 400)
-* Notes: Increased Strength so building will not die to only 1 bomber with 2 passes.
+*  Strength=1200 (Was 400)
+*  Notes: Increased Strength so building will not die to only 1 bomber with 2 passes.
 
+***
+
+
+***
+
+## Laser Fence Post:
+#  ![Laser Fence Post](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/lasricon.jpg)
+### * Balance:
+*  Adjacent=5 (Was 3)
+*  Notes: Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in curtain situations.
 
 ***
 
