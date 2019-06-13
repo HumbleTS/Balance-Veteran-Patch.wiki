@@ -43,7 +43,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 *  Burst=2 (Was 0.  Healing effect is split into two actions, allowing unit to distribute healing between two units automatically when it is more efficient.  This essentially allows it to have double the old healing power, and be more efficient at doing so)
 *  Range=4.5 (Was 2.83, increased range to make it a little easier to micro in infantry battles)
-*  Notes: Unit is very, very rarely used in pro games... **garbage**.  Unit is hard to micro-control and does not automatically 'stay with the pack' when guarding infantry unless manually micro-controlled.  Unit is not worth it's cost in almost all applications.  Goal is to make it worth its cost and the micro required to properly use the unit so that it will be used more often in pro games and not be such a worthless and neglected unit.
+*  Notes: Unit is very, very rarely used in pro games.  Unit is hard to micro-control and does not automatically 'stay with the pack' when guarding infantry unless manually micro-controlled.  Unit is not worth it's cost in almost all applications.  Goal is to make it worth its cost and the micro required to properly use the unit so that it will be used more often in pro games and not be such a worthless and neglected unit.
 
 ***
 
