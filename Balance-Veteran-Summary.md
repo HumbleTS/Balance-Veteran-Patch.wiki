@@ -1,4 +1,4 @@
-# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.45 (n1)
+# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.45
 
 Units must kill 3x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 6x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
@@ -469,6 +469,13 @@ Turret=Yes (Was no)
 
 ## Trees:
 *  Notes:  All trees are converted to prettier trees, but the amounts of trees and locations of trees are the exact same.  This is mostly a visual enhancement, as well as spicing things up by increasing the places units can hide behind (hijacker, ghost stalker, engineer, sam, artillery, etc.) due to some of the new trees being a little more _voluptuous_.  This also serves as a visual indicator that the Vet./Balance patch is enabled.
+***
+
+
+***
+
+## Special Thanks:
+*  Notes:  Thanks to everyone that has helped with testing and feedback with this project thus far, it would not be where it is today without all your help.
 ***
 
 
