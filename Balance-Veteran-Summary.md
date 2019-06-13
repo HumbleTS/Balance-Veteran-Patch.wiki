@@ -452,7 +452,7 @@ Turret=Yes (Was no)
 ***
 
 ## Crates (When enabled by host):
-### *Darkness, Explosion, HealBase, Money, Napalm, Reveal, Squad, Unit, Invincibility, IonStorm, Gas, and Tiberium crates are disabled.
+* Notes: Darkness (shroud), Explosion, HealBase, Money, Napalm, Reveal (shroud), Squad (free infantry), Unit (free vehicle), Invincibility (for 'x' seconds), IonStorm, Gas (chem), and Tiberium crates are disabled.  All other crates (upgrades, and missile) have equal chance of being in a crate.
 
 ***
 
@@ -461,6 +461,13 @@ Turret=Yes (Was no)
 
 ## IonStorm (When enabled by host):
 *  Notes:  Fixed error in IonStorm coding that made it do wrong damage amounts to certain armor types.  It can be verified that it was a typo/error by Westwood in the 2.03 patch, because their comments show what they meant to do, and they got the armor type orders backward.  Essentially IonStorm used to pummel NOD more than GDI since the error.
+***
+
+
+***
+
+## Trees:
+*  Notes:  All trees are converted to prettier trees, but the amounts of trees and locations of trees are the exact same.
 ***
 
 
