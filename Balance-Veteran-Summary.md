@@ -106,6 +106,8 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 
 ***
 
+***
+
 ##  Harvester:
 #  ![Harvester](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_harvicon.jpg)
 ### * Veteran:
