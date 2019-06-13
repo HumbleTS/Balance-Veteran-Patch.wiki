@@ -66,6 +66,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Self_Heal (to 50%)
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Speed + 20% Range + 20% Damage
+*  Notes: Although the Star Ghost Stalker is some-what rare, it is a pretty elite unit once acquired.
 
 ***
 
