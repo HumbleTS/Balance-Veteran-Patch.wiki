@@ -80,7 +80,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 *  Damage=16 (was 40)
 *  Burst=3 (Was 0)
-*  Notes: Unit is very, very rarely used in pro games. Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
+*  Notes: Unit is very, very rarely used in pro games and is total **garbage** by default.  Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
 
@@ -142,7 +142,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 *  Primary=MechRailgun (Was MammothTusk)
 *  Secondary=MammothTusk (Was MechRailgun)
-*  Notes: Swapping primary and secondary weapon fixes a long-known glitch in the MKII where it would shoot something once, then when trying to pick it up and shoot again it would walk for no reason.  This glitch was caused because the anti-air weapon was set to primary and had less range than the Railgun.  This glitch could be countered by using the Stop key, but did not consistently work in online play and was less usable the greater the lag in the game was.  This change affects nothing other than fixing this glitch.
+*  Notes: Swapping primary and secondary weapon fixes a long-known glitch in the MKII where it would shoot something once, then when trying to pick it up and shoot again it would walk for no reason.  This glitch was caused because the anti-air weapon was set to primary and had less range than the Railgun.  This glitch could be countered by using the Stop key, but did not consistently work in online play and was less usable the greater the lag in the game was.  This change affects nothing other than fixing this glitch.  Star MK/Carryall combo is extremely strong, but also a bit difficult to get, and rather easy to loose with one mis-click.
 ***
 
 
@@ -189,7 +189,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
-*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are **garbage**.
 
 ***
 
@@ -242,7 +242,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 *  Damage=13 (Was 10)
 *  Range=5 (Was 4)
-*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
+*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is **garbage** Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
 
@@ -337,7 +337,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 * Armour=wood (Was light)
 * CloakingSpeed=3 (Was 5)
 Turret=Yes (Was no)
-* Notes: Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
+* Notes: Default unit is **garbage**.  Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
 
 ***
 
@@ -374,7 +374,7 @@ Turret=Yes (Was no)
 #  ![Weed Eater](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/weedicon.jpg)
 ### * Balance:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Weed Eater can only get one upgrade (like Harvester).
+*  Notes: Fixed glitchy movement where unit would avoid near-by enemy units even when being told to go to those units area.  It was especially glitchy in slightly laggy games.  Weed Eater can only get one upgrade (like Harvester).
 
 ***
 
@@ -409,7 +409,7 @@ Turret=Yes (Was no)
 * Armor=Heavy (Was wood)
 * Strength=600 (Was 725, decreased to compensate for new armor type.)
 * Rate of Fire=46 (Was 120)
-* Notes: Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
+* Notes: Default unit is **garbage** Vs. players of competent skill level. Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
 
 ***
 
@@ -431,7 +431,7 @@ Turret=Yes (Was no)
 #  ![Laser Fence Post](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/lasricon.jpg)
 ### * Balance:
 *  Adjacent=5 (Was 3)
-*  Notes: Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in curtain situations.
+*  Notes: Default unit is **garbage** and worthless in high speed games Vs. decent players. Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in curtain situations.
 
 ***
 
@@ -444,7 +444,7 @@ Turret=Yes (Was no)
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
-*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are **garbage**.
 
 ***
 
@@ -467,7 +467,7 @@ Turret=Yes (Was no)
 ***
 
 ## Trees:
-*  Notes:  All trees are converted to prettier trees, but the amounts of trees and locations of trees are the exact same.  This is mostly a visual enhancement, as well as spicing things up by increasing the places units can hide behind (hijacker, ghost stalker, engineer, sam, artillery, etc.).  This also serves as a visual indicator that the Vet./Balance patch is enabled.
+*  Notes:  All trees are converted to prettier trees, but the amounts of trees and locations of trees are the exact same.  This is mostly a visual enhancement, as well as spicing things up by increasing the places units can hide behind (hijacker, ghost stalker, engineer, sam, artillery, etc.) due to some of the new trees being a little more _voluptuous_.  This also serves as a visual indicator that the Vet./Balance patch is enabled.
 ***
 
 
