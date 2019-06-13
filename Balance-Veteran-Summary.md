@@ -200,7 +200,6 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 ### * Balance:
 * No longer have to keep tech center to make seeker/Ion upgrades.  After teching, tech can be sold, and upgrade center/upgrades can be made.
 * Notes: Hunter-Seeker / Ion cannon are rarely used in Pro games.  They are usually only used when one side is significantly ahead, or when one team is a significantly higher skill-level.  The goal is to make these upgrades slightly more common in Pro match-ups and not just 'troll' games.
-***
 
 ***
 
