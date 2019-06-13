@@ -258,7 +258,7 @@ Units must kill 3x their cost value to get each upgrade.  There are a total of t
 *  Proximity=No (Was Yes)
 *  Ranged=No (Was Yes)
 *  Acceleration=12 (Was 3)
-*  Notes: Since the Rate of Fire is the same, it gets the same amount of shots off as it would by default.  The edits make it more accurate Vs. moving targets (Like Q-Walking Titans).  The default Cyborg Commando could be defeated by two Titans that were Q-ing, now it requires 3.  Damage Vs. stationary targets or targets running directly away from it (Like a Ghost Stalker) are not affected.  The first Veteran upgrade is Damage increase instead of the MKII's Health increase, because the Cyborg Commando is more frequently used as a 'kamikaze' unit, and is a lot harder to save.  The goal is to make it more useful until it actually gets the second upgrade (and becomes a Star unit), in which it would be much more worth saving.  Since the MKII is so much stronger and easier to save, we felt an initial Damage upgrade suited it better than a Health upgrade.
+*  Notes: Since the Rate of Fire is the same, it gets the same amount of shots off as it would by default.  The edits make it more accurate Vs. moving targets (Like Q-Walking Titans).  The default Cyborg Commando could be defeated by two Titans that were Q-ing, now it requires 3.  Damage Vs. stationary targets or targets running directly away from it (Like a Ghost Stalker) are not affected.
 
 ***
 
