@@ -472,3 +472,6 @@ Turret=Yes (Was no)
 ## Trees:
 *  Notes:  All trees are converted to prettier trees, but the amounts of trees and locations of trees are the exact same.  This is mostly a visual enhancement, as well as spicing things up by increasing the places units can hide behind (hijacker, ghost stalker, engineer, sam, artillery, etc.) due to some of the new trees being a little more _voluptuous_.  This also serves as a visual indicator that the Vet./Balance patch is enabled.
 ***
+
+
+***
