@@ -2,7 +2,7 @@
 
 Units must kill 3x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 6x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
-All maps with these applied, also have all cliff glitches, and other issues fixed as well.
+All maps with this patch applied, also have all cliff glitches, and other issues fixed as well.
 
 ***
 
