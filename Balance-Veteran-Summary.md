@@ -434,7 +434,7 @@ Turret=Yes (Was no)
 #  ![Laser Fence Post](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/lasricon.jpg)
 ### * Balance:
 *  Adjacent=5 (Was 3)
-*  Notes: Default unit is **garbage** and worthless in high speed games Vs. decent players. Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in curtain situations.
+*  Notes: Default unit is **garbage** and worthless in high speed games Vs. decent players. Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in certain situations.
 
 ***
 
