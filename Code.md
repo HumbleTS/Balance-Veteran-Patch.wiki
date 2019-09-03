@@ -4,11 +4,11 @@
 Author=Humble/Skylegend/Xme
 Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-Summary
 
-; List of changes for Veteran & Balance Patch 2.45
+; List of changes for Veteran & Balance Patch 2.46
 
 
 [General]
-VeteranRatio=3.0	; must destroy this multiple of self-value to become a veteran [per level]
+VeteranRatio=3.5	; must destroy this multiple of self-value to become a veteran [per level]
 VeteranCombat=.20	; combat BONUS factor when unit is a veteran
 VeteranSpeed=.20	; speed BONUS factor when unit is a veteran
 VeteranArmor=.20	; armor BONUS when unit is a veteran
@@ -22,11 +22,6 @@ LightBlueTint=0.01
 LightGreenTint=0.6
 LightIntensity=0.03
 LightVisibility=1800
-
-
-; ** Modify Tib Trees **
-;[TIBTRE03]
-;TiberiumToSpawn=2	; now it spawns the Vinifera (blue) tiberium
 
 
 ; Crate Powerups
@@ -267,7 +262,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improve
 
 ; Deployed Tick Tank 
 [GATICK]
-Strength=450				; was 350 (slightly stronger then a Titan when deployed and takes similar damage from bomber(S) as a Titan)
+Strength=400				; was 350 (slightly stronger then a Titan when deployed and takes similar damage from bomber(S) as a Titan)
 Elite=Elite90mm				; was 120mmx (changed elite weapon when unit becomes promoted)
 EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
 
@@ -600,7 +595,7 @@ Report=BIGGGUN1
 ; Elite Disruptor Beam		; created elite version of standard weapon for Disruptor
 [EliteSonicZap]
 Damage=1
-AmbientDamage=4			; 20% increase from standard weapon
+AmbientDamage=3			; increasing damage would make beam 1 shot buildings
 ROF=120
 Range=7.2			; 20% increase from standard weapon
 Projectile=Null
