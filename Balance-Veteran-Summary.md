@@ -456,6 +456,7 @@ Turret=Yes (Was no)
 
 ## Veinhole Monster:
 * Strength=3000 (Was 1500)
+* Notes: Makes them slightly harder to kill.
 
 ***
 
