@@ -6,6 +6,12 @@ Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-S
 
 ; List of changes for Veteran & Balance Patch 2.46
 
+[VEINTREE]
+Name=Veinhole Tree
+Armor=None
+Image=None
+Strength=3000
+IsVeinhole=true
 
 [General]
 VeteranRatio=3.5	; must destroy this multiple of self-value to become a veteran [per level]
