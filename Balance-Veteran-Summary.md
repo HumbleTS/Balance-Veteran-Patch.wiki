@@ -454,6 +454,14 @@ Turret=Yes (Was no)
 
 ***
 
+## Veinhole Monster:
+* Strength=3000 (Was 1500)
+
+***
+
+
+***
+
 ## Crates (When enabled by host):
 * Notes: Darkness (shroud), Explosion, HealBase, Money, Napalm, Reveal (shroud), Squad (free infantry), Unit (free vehicle), Invincibility (for 'x' seconds), IonStorm, Gas (chem), and Tiberium crates are disabled.  All other crates (upgrades, and missile) have equal chance of being in a crate.
 
