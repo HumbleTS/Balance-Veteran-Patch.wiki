@@ -18,8 +18,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
 
 ***
 
@@ -29,8 +29,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ## Disc Thrower:
 #  ![Disc Thrower](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e2icon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
 
 ***
 
@@ -218,8 +218,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Range + 20% Damage
 
 ***
 
@@ -229,8 +229,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ## Rocket Infantry:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Range + 20% Damage
 
 ***
 
@@ -240,8 +240,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ## Cyborg:
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
 ### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +Self_Heal (to 50%) + 20% Range + 20% Damage (+40% Damage total)
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
 ### * Balance:
 *  Damage=13 (Was 10)
 *  Range=5 (Was 4)
@@ -301,7 +301,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance (Only while deployed):
-* Strength=400 (Original was 350, last version of Vet was 450)
+* Strength=350 (Original was 350, last version of Vet was 400)
 * Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Strength buff while deployed makes it slighty stronger than a titan (it is slightly weaker than a titan when not deployed), thus making a point in deploying it.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.  Purpose is to make it worth deploying tick tanks in Pro matches (Other than the sole purpose of being good Vs. the MKII Railgun weapon).
 
 ***
@@ -350,8 +350,7 @@ Turret=Yes (Was no)
 ## Subterranean APC:
 #  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
 ### * Balance:
-* Strength=210 (Was 175)
-* Notes: Slightly increased strength so MKII can barely not one-shot it.  Goal is to hopefully make it slightly easier to save APC/Cyborg Commando combo and some-what make up for how Over-Powered the Carryall/MKII combo is.
+* Strength=175 (Default was 175)
 
 ***
 
@@ -364,8 +363,7 @@ Turret=Yes (Was no)
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
 ### * Balance:
-* ThreatAvoidanceCoefficient=0.00 (Was 0.65)
-* MovementZone=Destroyer (Was Crusher)
+* ThreatAvoidanceCoefficient=0.32 (Default was 0.65)
 * Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
