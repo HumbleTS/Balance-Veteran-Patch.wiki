@@ -1,17 +1,12 @@
 ;Vet
 
 [CnCNet]
-Author=Humble/Skylegend/Xme
+Version=[Vet.Bal.2.47]
+Author=Humble/Skylegend/Xme/NME/Mola/Cambria/Tigerr/Trooper/Black/Etc./Etc.
 Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-Summary
 
-; List of changes for Veteran & Balance Patch 2.46
+; List of changes for Veteran & Balance Patch 2.47
 
-[VEINTREE]
-Name=Veinhole Tree
-Armor=None
-Image=None
-Strength=3000
-IsVeinhole=true
 
 [General]
 VeteranRatio=3.5	; must destroy this multiple of self-value to become a veteran [per level]
@@ -19,15 +14,6 @@ VeteranCombat=.20	; combat BONUS factor when unit is a veteran
 VeteranSpeed=.20	; speed BONUS factor when unit is a veteran
 VeteranArmor=.20	; armor BONUS when unit is a veteran
 VeteranROF=.20		; rate of fire BONUS when unit is a veteran
-
-
-; ** Lighting **
-[INGRNLMP]		; invisible green lamp used for lighting effects on tiberium fields with tiberium trees
-LightRedTint=0.01
-LightBlueTint=0.01
-LightGreenTint=0.6
-LightIntensity=0.03
-LightVisibility=1800
 
 
 ; Crate Powerups
@@ -56,6 +42,21 @@ Pod=1,<none>			; drop pod special
 ; Ion Storm Strike
 [IonWH]
 Verses=100%,90%,75%,60%,25%	; was in wrong order due to typo, fixed to damage armor types in order of strength properly
+
+
+; ***** NEUTRAL / SHARED UNITS *****
+
+
+; Light Infantry
+[E1]
+Elite=EliteMinigun			; added elite weapon when unit becomes promoted
+EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
+
+
+; Harvester
+[HARV]
+ThreatAvoidanceCoefficient=0.32		; was 0.65 (decreased threat avoidance factor)
+EliteAbilities=TIBERIUM_HEAL		; default was none
 
 
 
@@ -99,13 +100,13 @@ Prerequisite=GAPLUG	; was Prerequisite=GAPLUG,GATECH,GAWEAP (removed requirement
 ; Disc Thrower
 [E2]
 Elite=EliteGrenade
-EliteAbilities=FIREPOWER,STRONGER	; was SCATTER (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
+EliteAbilities=STRONGER			;was SCATTER (changed 1st upgraded to increased strength)
 
 
 ; Jumpjet Infantry
 [JUMPJET]
 Elite=EliteJumpCannon			; added elite weapon when unit becomes promoted
-EliteAbilities=FIREPOWER,STRONGER	; was RADAR_INVISIBLE (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
+EliteAbilities=FIREPOWER,STRONGER	; was RADAR_INVISIBLE (changed 1st upgraded to increased firepower, 2nd upgrade to increased strength)
 
 
 ; Ghost Stalker
@@ -168,19 +169,19 @@ EliteAbilities=FIREPOWER,SELF_HEAL	; was RADAR_INVISIBLE (changed 1st upgraded t
 
 
 ; NOD Gate A
-[GAGATE_A]
+[NAGATE_A]
 DeployTime=0.022	; was 0.044 (increased the structure deploy animation)
 GateCloseDelay=0.044	; was 0.2 (deacresed the delay time for gate to open)
 
 
 ; NOD Gate B
-[GAGATE_B]
+[NAGATE_B]
 DeployTime=0.022	; was 0.044 (increased the structure deploy animation)
 GateCloseDelay=0.044	; was 0.2 (deacresed the delay time for gate to open)
 
 
 ; Pavement
-[GAPAVE]
+[NAPAVE]
 Adjacent=5		; was 3 (increased the maximum distance pavement could be placed from a players base structures)
 
 
@@ -197,33 +198,28 @@ Adjacent=5		; was 3 (increased the maximum distance laser fence post can be plac
 [NAOBEL]
 Armor=heavy		; was wood (wood armor type too weak vs GDI bombers)
 Strength=600		; was 725 (decreased for balancing with Armor upgrade)
+;This is the only way to buff the obelisk to where one bomber cannot bomb it, without negatively affecting its armor too much against titans (see armor types).
 
 
 ; Obelisk Laser Beam
 [LaserFire]
-ROF=46			; was 120 (this is essentially half after charge)
+ROF=46					; was 120 (this is essentially half after charge (glow) animation is taken into account)
 
 
 
 ; ~ NOD UNITS ~
 
 
-; Light Infantry
-[E1]
-Elite=EliteMinigun			; added elite weapon when unit becomes promoted
-EliteAbilities=FIREPOWER,STRONGER	; was SCATTER (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
-
-
 ; Rocket Infantry
 [E3]
 Elite=EliteBAZOOKA			; added elite weapon when unit becomes promoted
-EliteAbilities=FIREPOWER,STRONGER	; was SCATTER (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
+EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
 
 
 ; Cyborg
 [CYBORG]
 Elite=EliteVulcan3			; added elite weapon when unit becomes promoted
-EliteAbilities=FIREPOWER,SELF_HEAL	; was SCATTER (changed 1st upgraded to improved weapon, 2nd upgrade to self healing)
+EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
 
 
 ; Cyborg Commando
@@ -248,6 +244,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was VEIN_PROOF (changed 1st upgraded to impr
 ; Artillery
 [ART2]
 TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs)
+; This allows artillery to do what MLRS could already do as far as saving WF, Ref by using micro Vs. harv bombs.
 Elite=Elite155mm			; added elite weapon when unit becomes promoted
 EliteAbilities=FIREPOWER,STRONGER	; was SELF_HEAL (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
 
@@ -261,6 +258,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was SELF_HEAL (changed 1st upgraded to impro
 ; Tick Tank
 [TTNK]
 TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs)
+; This allows artillery to do what Titan could already do as far as saving WF, Ref by using micro Vs. harv bombs.
 Armor=heavy				; was light (changed armor type to be comparable to Titan when getting bombed)
 Elite=Elite90mm				; was 120mmx (changed elite weapon when unit becomes promoted)
 EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
@@ -268,19 +266,12 @@ EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improve
 
 ; Deployed Tick Tank 
 [GATICK]
-Strength=400				; was 350 (slightly stronger then a Titan when deployed and takes similar damage from bomber(S) as a Titan)
 Elite=Elite90mm				; was 120mmx (changed elite weapon when unit becomes promoted)
 EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
 
 
-; Subterranean APC
-[SAPC]
-Strength=210				; was 175 (improved strength so mk2 couldnt 1-shot it)
-
-
 ; Devil's Tongue
-[SUBTANK]
-Strength=300				; default 300 (unit doesn't get credit for kills to become promoted due to fire weapon)
+[SUBTANK]				; (unit doesn't get credit for kills to become promoted due to fire weapon)
 
 
 ; Stealth Tank
@@ -291,13 +282,6 @@ CloakingSpeed=3				; was 5
 Turret=Yes				; was no (can Q now)
 Elite=EliteDragon			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; was EXPLODES (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
-
-
-; Harvester
-[HARV]
-ThreatAvoidanceCoefficient=0.00		; was 0.65 (removed threat avoidance factor)
-MovementZone=Destroyer			; was Crusher (copied from Titan)
-EliteAbilities=TIBERIUM_HEAL		; defualt was none
 
 
 ; Weed Eater
@@ -323,16 +307,26 @@ EliteAbilities=FIREPOWER,SELF_HEAL	; was RADAR_INVISIBLE (changed 1st upgraded t
 
 ; Tiberium Fiend
 [DOGGIE]
+Cost=330				; assigned cost value so units get at least some credit for killing it
+Trainable=Yes
 Elite=EliteFiendShard			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; default was none (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
 
 
 ; Adult Visceroid
 [VISC_LRG]
-Cost=330
+Cost=330				; assigned cost value so units get at least some credit for killing it
 Trainable=Yes
 Elite=EliteSlimeAttack			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; default was none (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
+
+
+[VEINTREE]
+Name=Veinhole Tree
+Armor=None
+Image=None
+Strength=3000				;Increased Veintree strength
+IsVeinhole=true
 
 
 
