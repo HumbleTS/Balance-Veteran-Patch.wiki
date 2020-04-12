@@ -130,7 +130,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Range (Removed + 20% Damage)
+*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Range
 
 ***
 
