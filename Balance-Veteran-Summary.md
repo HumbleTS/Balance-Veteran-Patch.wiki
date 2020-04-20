@@ -117,8 +117,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
 ### * Balance:
-*  ThreatAvoidanceCoefficient=0.00 (Was 0.65)
-*  MovementZone=Destroyer (Was Crusher)
+*  ThreatAvoidanceCoefficient=0.32 (Was 0.65)
 *  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
@@ -301,7 +300,6 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance (Only while deployed):
-* Strength=350 (Original was 350, last version of Vet was 400)
 * Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Strength buff while deployed makes it slighty stronger than a titan (it is slightly weaker than a titan when not deployed), thus making a point in deploying it.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.  Purpose is to make it worth deploying tick tanks in Pro matches (Other than the sole purpose of being good Vs. the MKII Railgun weapon).
 
 ***
