@@ -17,10 +17,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
-
+### * Veteran: None
 ***
 
 
@@ -28,9 +25,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Disc Thrower:
 #  ![Disc Thrower](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e2icon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
+### * Veteran: None
 
 ***
 
@@ -54,9 +49,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Jump Jet:
 #  ![Jump Jet](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/jjeticon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health +20% Range + 20% Damage (+40% Damage total)
+### * Veteran: None
 
 ***
 
@@ -81,8 +74,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance:
-*  Damage=16 (was 40)
-*  Burst=3 (Was 0)
+*  Damage=31 (was 40)
+*  Burst=2 (Was 0)
 *  Notes: Unit is very, very rarely used in pro games and is total **garbage** by default.  Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
@@ -216,9 +209,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Range + 20% Damage
+### * Veteran: None
 
 ***
 
@@ -227,9 +218,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Rocket Infantry:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Range + 20% Damage
+### * Veteran: None
 
 ***
 
@@ -238,12 +227,10 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Cyborg:
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: + 20% Range + 20% Damage
+### * Veteran: None
 ### * Balance:
 *  Damage=13 (Was 10)
-*  Range=5 (Was 4)
+*  Range=4.25 (Was 4)
 *  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is **garbage** Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
@@ -273,10 +260,6 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
-### * Balance:
-*  Damage: 13 (Was 40)
-*  Burst: 3 (Was 0)
-*  Notes: Decreased damage and added Burst of 3.  This essentially allows buggy to do same amount of damage, but split damage up efficiently between targets that are low health and do not require full shots to finish off.  Even though it is good at scouting, it at least now is some-what effective helping Vs. infantry.
 
 ***
 
@@ -300,7 +283,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Damage
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: +20% Health + 20% Range + 20% Damage (+40% Damage total)
 ### * Balance (Only while deployed):
-* Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Strength buff while deployed makes it slighty stronger than a titan (it is slightly weaker than a titan when not deployed), thus making a point in deploying it.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.  Purpose is to make it worth deploying tick tanks in Pro matches (Other than the sole purpose of being good Vs. the MKII Railgun weapon).
+* Notes: Deployed tick tank would get absolutely pummeled by one bomber pass, making it weaker while deployed than not.  It cannot be deployed on tiberium, or on terrace edges.  It has to be completely stationary before deploying, and has a delay to deploy, thus making it loose a shot while deploying.  Orca Bomber damage to Concrete armor was changed to be the same as it is to Heavy armor, so a tick tank now does not have a significant handicap while deployed.
 
 ***
 
@@ -347,8 +330,6 @@ Turret=Yes (Was no)
 
 ## Subterranean APC:
 #  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
-### * Balance:
-* Strength=175 (Default was 175)
 
 ***
 
