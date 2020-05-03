@@ -1,11 +1,10 @@
 ;Vet
 
 [CnCNet]
-Version=[Vet.Bal.2.47]
-Author=Humble/Skylegend/Xme/NME/Mola/Cambria/Tigerr/Trooper/Black/Etc./Etc.
+Author=Humble/Skylegend/Xme/NME/Mola/Cambria/Trooper/Black/Etc./Etc.
 Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-Summary
 
-; List of changes for Veteran & Balance Patch 2.47
+; List of changes for Veteran & Balance Patch 2.48
 
 
 [General]
@@ -14,6 +13,7 @@ VeteranCombat=.20	; combat BONUS factor when unit is a veteran
 VeteranSpeed=.20	; speed BONUS factor when unit is a veteran
 VeteranArmor=.20	; armor BONUS when unit is a veteran
 VeteranROF=.20		; rate of fire BONUS when unit is a veteran
+;These bonuses only apply if they have the cooresponding upgrade assigned to them
 
 
 ; Crate Powerups
@@ -47,15 +47,9 @@ Verses=100%,90%,75%,60%,25%	; was in wrong order due to typo, fixed to damage ar
 ; ***** NEUTRAL / SHARED UNITS *****
 
 
-; Light Infantry
-[E1]
-Elite=EliteMinigun			; added elite weapon when unit becomes promoted
-EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
-
-
 ; Harvester
 [HARV]
-ThreatAvoidanceCoefficient=0.32		; was 0.65 (decreased threat avoidance factor)
+ThreatAvoidanceCoefficient=0.32		; was 0.65 (decreased threat avoidance factor). makes harvester less glitchy.
 EliteAbilities=TIBERIUM_HEAL		; default was none
 
 
@@ -69,13 +63,13 @@ EliteAbilities=TIBERIUM_HEAL		; default was none
 ; GDI Gate A
 [GAGATE_A]
 DeployTime=0.022	; was 0.044 (increased the structure deploy animation)
-GateCloseDelay=0.044	; was 0.2 (deacresed the delay time for gate to open)
+GateCloseDelay=0.044	; was 0.2 (decreased the delay time for gate to open)
 
 
 ; GDI Gate B
 [GAGATE_B]
 DeployTime=0.022	; was 0.044 (increased the structure deploy animation)
-GateCloseDelay=0.044	; was 0.2 (deacresed the delay time for gate to open)
+GateCloseDelay=0.044	; was 0.2 (decreased the delay time for gate to open)
 
 
 ; Pavement
@@ -85,7 +79,7 @@ Adjacent=5		; was 3 (increased the maximum distance pavement could be placed fro
 
 ; Ion Cannon Uplink
 [GAPLUG3]
-Prerequisite=GAPLUG	; was Prerequisite=GAPLUG,GATECH (removed requirement to have GDI Tech Center to acquire Ion Cannon Uplink add-on)
+Prerequisite=GAPLUG	; was Prerequisite=GAPLUG,GATECH (removed requirement to keep GDI Tech Center to acquire Ion Cannon Uplink add-on)
 
 
 ; Hunter Seeker Control
@@ -95,18 +89,6 @@ Prerequisite=GAPLUG	; was Prerequisite=GAPLUG,GATECH,GAWEAP (removed requirement
 
 
 ; ~ GDI UNITS ~
-
-
-; Disc Thrower
-[E2]
-Elite=EliteGrenade
-EliteAbilities=STRONGER			;was SCATTER (changed 1st upgraded to increased strength)
-
-
-; Jumpjet Infantry
-[JUMPJET]
-Elite=EliteJumpCannon			; added elite weapon when unit becomes promoted
-EliteAbilities=FIREPOWER,STRONGER	; was RADAR_INVISIBLE (changed 1st upgraded to increased firepower, 2nd upgrade to increased strength)
 
 
 ; Ghost Stalker
@@ -210,18 +192,6 @@ ROF=46					; was 120 (this is essentially half after charge (glow) animation is 
 ; ~ NOD UNITS ~
 
 
-; Rocket Infantry
-[E3]
-Elite=EliteBAZOOKA			; added elite weapon when unit becomes promoted
-EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
-
-
-; Cyborg
-[CYBORG]
-Elite=EliteVulcan3			; added elite weapon when unit becomes promoted
-EliteAbilities=STRONGER			; was SCATTER (changed 1st upgraded to increased strength)
-
-
 ; Cyborg Commando
 [CYC2]
 Trainable=yes				; default was no (this needs to be changed to enable upgrades)
@@ -243,7 +213,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was VEIN_PROOF (changed 1st upgraded to impr
 
 ; Artillery
 [ART2]
-TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs)
+TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs, like MLRS can)
 ; This allows artillery to do what MLRS could already do as far as saving WF, Ref by using micro Vs. harv bombs.
 Elite=Elite155mm			; added elite weapon when unit becomes promoted
 EliteAbilities=FIREPOWER,STRONGER	; was SELF_HEAL (changed 1st upgraded to improved weapon, 2nd upgrade to increased strength)
@@ -257,7 +227,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was SELF_HEAL (changed 1st upgraded to impro
 
 ; Tick Tank
 [TTNK]
-TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs)
+TooBigToFitUnderBridge=true		; added line of code (unit can absorb damage when stopped on war factory & refinery structures preventing harvester bombs, like titan can)
 ; This allows artillery to do what Titan could already do as far as saving WF, Ref by using micro Vs. harv bombs.
 Armor=heavy				; was light (changed armor type to be comparable to Titan when getting bombed)
 Elite=Elite90mm				; was 120mmx (changed elite weapon when unit becomes promoted)
@@ -278,7 +248,7 @@ EliteAbilities=FIREPOWER,STRONGER	; was SENSORS (changed 1st upgraded to improve
 [STNK]
 Strength=230				; was 180 (now same as MLRS)
 Armour=wood				; was light (now same as MLRS)
-CloakingSpeed=3				; was 5
+CloakingSpeed=3				; was 5 (cloak speed 3 just dies before getting a shot off)
 Turret=Yes				; was no (can Q now)
 Elite=EliteDragon			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; was EXPLODES (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
@@ -307,26 +277,17 @@ EliteAbilities=FIREPOWER,SELF_HEAL	; was RADAR_INVISIBLE (changed 1st upgraded t
 
 ; Tiberium Fiend
 [DOGGIE]
-Cost=330				; assigned cost value so units get at least some credit for killing it
-Trainable=Yes
+Cost=330
 Elite=EliteFiendShard			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; default was none (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
 
 
 ; Adult Visceroid
 [VISC_LRG]
-Cost=330				; assigned cost value so units get at least some credit for killing it
+Cost=330
 Trainable=Yes
 Elite=EliteSlimeAttack			; added elite weapon when unit becomes promoted
 EliteAbilities=STRONGER,SELF_HEAL	; default was none (changed 1st upgraded to increased strength, 2nd upgrade to self healing)
-
-
-[VEINTREE]
-Name=Veinhole Tree
-Armor=None
-Image=None
-Strength=3000				;Increased Veintree strength
-IsVeinhole=true
 
 
 
@@ -355,39 +316,6 @@ Warhead=Slimer
 Report=VICER1
 
 
-; Light Infantry Elite Weapon	; created elite version of standard weapon for Light Infantry
-[EliteMinigun]
-Damage=10			; 20% increase from standard weapon
-ROF=21
-Projectile=Invisible
-Speed=100
-Warhead=SA
-Range=4.80			; 20% increase from standard weapon
-Report=INFGUN3,GOSTGUN1,SLVKGUN1
-
-
-; Elite Disc Thrower Weapon	; created elite version of standard weapon for Disc Thrower
-[EliteGrenade]
-Damage=48			; 20% increase from standard weapon
-ROF=60
-Range=5.4			; 20% increase from standard weapon
-Projectile=Lobbed
-Speed=5
-Warhead=HE
-Bright=yes
-
-
-; Rocket Infantry Elite Weapon	; created elite version of standard weapon for Rocket Infantry
-[EliteBAZOOKA]
-Damage=30			; 20% increase from standard weapon
-ROF=60
-Projectile=AAHeatSeeker2
-Speed=25
-Warhead=AP
-Range=7.20			; 20% increase from standard weapon
-Report=RKETINF1
-TurboBoost=yes
-
 
 ; Medic Healing			; improved medic healing
 [Heal]
@@ -395,41 +323,16 @@ Burst=2				; was 0
 Range=4.5			; was 2.83
 
 
-; Elite Jump Jet Cannon		; created elite version of standard weapon for Jump Jet Infantry
-[EliteJumpCannon]
-Damage=18 			; 20% increase from standard weapon
-Burst=2
-ROF=40
-Range=6  			; 20% increase from standard weapon
-Projectile=Invisible3
-Speed=100
-Warhead=SA
-Report=JUMPJET1
-
-
 ; Cyborg's Vulcan cannon
 [Vulcan3]
 Damage=13			; increased damage from 10 to 13
-Range=5				; increased default weapon range to be superior to Light Infantry and effective in Infantry fights
+Range=4.25			; increased default weapon range from 4 to 4.25 to be superior to Light Infantry and effective in Infantry fights
 
 
-; Cyborg's Elite Vulcan cannon	; created elite version of standard weapon for Cyborg
-[EliteVulcan3]
-Damage=16			; 20% increase from standard weapon
-Burst=3
-ROF=30
-Projectile=Invisible
-Speed=100
-Warhead=SA
-Range=6				; 20% increase from standard weapon
-Report=CYGUN1
-
-
-; Wolverine Cannon		; improved Wolverin weapon
+; Wolverine Cannon		; improved Wolverine weapon to be slightly higher damage and utilize burst mode
 [AssaultCannon]
-Damage=16			; was 40
-Burst=3				; was 0
-ROF=25 				; was 50
+Damage=31			; was 40
+Burst=2				; was 0
 
 
 ; Elite Wolverine Cannon	; created elite version of standard weapon for Wolverine
@@ -468,12 +371,6 @@ Speed=30
 Warhead=AP
 Report=HOVRMIS1
 MinimumRange=2
-
-
-; Assault Buggy Cannon		; improved Assasult Buggy Weapon and added Burst
-[RaiderCannon]
-Damage=13			; was 40
-Burst=3				; was 0
 
 
 ; Elite Assault Buggy Cannon	; created elite version of standard weapon for Attack Buggy
@@ -515,16 +412,15 @@ Lobber=yes
 
 ; Elite Tick Tank Weapon	; created elite version of standard weapon for Tick Tank
 [Elite90mm]
-Damage=44			; was 50 by default (with burst of 2 = 100 damage) (now 20% increase from standard weapon)
-Burst=2
-ROF=50				; was 80 by default (now 20% increase from standard weapon)
+Damage=43			; 20% increase from standard weapon
+ROF=50				; was 80 by default (now same as standard weapon)
 Projectile=Cannon
 Speed=40
 Warhead=AP
 Range=8.1			; 20% increase from standard weapon
 Report=120MMF			; was 120MMX9 (double shot sound)
 Anim=GUNFIRE
-Bright=true
+Bright=yes
 
 
 ; Elite Stealth Tank Weapon	; created elite version of standard weapon for Stealth Tank
