@@ -1,4 +1,4 @@
-# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.48
+# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.49
 
 Units must kill 3.5x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 7x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
 
@@ -120,9 +120,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ##  Disruptor:
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
-### * Veteran:
-*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: +20% Health
-*  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Auto Heal to 50% Health + 20% Range
+### * Veteran: None
 
 ***
 
@@ -229,8 +227,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
 ### * Veteran: None
 ### * Balance:
-*  Damage=13 (Was 10)
-*  Range=4.25 (Was 4)
+*  Damage=12 (Was 10)
+*  Range=5 (Was 4)
 *  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is **garbage** Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
