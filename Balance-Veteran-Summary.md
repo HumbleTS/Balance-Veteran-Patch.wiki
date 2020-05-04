@@ -109,9 +109,6 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
-### * Balance:
-*  ThreatAvoidanceCoefficient=0.32 (Was 0.65)
-*  Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
 
