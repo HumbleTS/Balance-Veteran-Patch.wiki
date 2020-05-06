@@ -120,7 +120,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ##  Disruptor:
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
-### * Veteran: None (Disruptor already very strong unit, and also the NOD devil tongue is unable to get upgrades, so it makes sense not to give this unit upgrades).
+### * Veteran: 
+None (Disruptor already very strong unit, and also the NOD devil tongue is unable to get upgrades, so it makes sense not to give this unit upgrades).
 
 ***
 
