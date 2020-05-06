@@ -76,7 +76,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ### * Balance:
 *  Damage=31 (was 40)
 *  Burst=2 (Was 0)
-*  Notes: Unit is very, very rarely used in pro games and is total **garbage** by default.  Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
+*  Notes: Unit is very, very rarely used in pro games and is unusable by default.  Unit is not worth it's cost in almost all applications.  Making a Titan and squishing infantry is even more efficient.  Goal is to make it worth its cost so that it will be used more often in pro games and not be such a worthless unit, but to avoid making the unit over-powered. Burst of 3 allows three shots in one, allowing unit to automatically split shots up between weaker units that only require 16 damage or less to be killed, when necessary.  Allows unit to be more efficient.  Damage was decreased to account for Burst of 3.
 
 ***
 
