@@ -17,7 +17,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 ***
 
 
@@ -25,7 +26,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Disc Thrower:
 #  ![Disc Thrower](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e2icon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -49,7 +51,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Jump Jet:
 #  ![Jump Jet](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/jjeticon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -204,7 +207,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -213,7 +217,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Rocket Infantry:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -222,7 +227,8 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Cyborg:
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
-### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
+### * Veteran: None 
+(Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 ### * Balance:
 *  Damage=12 (Was 10)
 *  Range=5 (Was 4)
