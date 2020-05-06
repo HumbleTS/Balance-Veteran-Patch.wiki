@@ -321,7 +321,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 * Strength=230 (Was 180)
 * Armour=wood (Was light)
 * CloakingSpeed=3 (Was 5)
-Turret=Yes (Was no)
+* Turret=Yes (Was no)
 * Notes: Default unit is unusable.  Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
 
 ***
