@@ -17,7 +17,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/gdi_e1icon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 ***
 
 
@@ -25,7 +25,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Disc Thrower:
 #  ![Disc Thrower](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e2icon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -49,7 +49,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Jump Jet:
 #  ![Jump Jet](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/jjeticon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -117,7 +117,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ##  Disruptor:
 #  ![Distuptor](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/soniicon.jpg)
-### * Veteran: None
+### * Veteran: None (Disruptor already very strong unit, and also the NOD devil tongue is unable to get upgrades, so it makes sense not to give this unit upgrades).
 
 ***
 
@@ -204,7 +204,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ***
 ## Light Infantry:
 #  ![Light Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/nod_e1icon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -213,7 +213,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Rocket Infantry:
 #  ![Rocket Infantry](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/e4icon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 
 ***
 
@@ -222,7 +222,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 
 ## Cyborg:
 #  ![Cyborg](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/cybiicon.jpg)
-### * Veteran: None
+### * Veteran: None (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 ### * Balance:
 *  Damage=12 (Was 10)
 *  Range=5 (Was 4)
@@ -336,9 +336,6 @@ Turret=Yes (Was no)
 ### * Veteran:
 *  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)Veteran Upgrade 1: Heals in tiberium
 *  ![Star](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pipstar.png)Veteran Upgrade 2: Game is hard-coded so unit can only receive one upgrade
-### * Balance:
-* ThreatAvoidanceCoefficient=0.32 (Default was 0.65)
-* Notes: Fixed glitchy harvester movement where unit would avoid near-by enemy units even when being told to go to/over those units.  It was especially glitchy in slightly laggy games.  Harvester will now 'listen' to commands much better.  It is extremely rare to get an upgraded harvester since it would have to squish an insane amount of infantry.
 
 ***
 
@@ -384,7 +381,7 @@ Turret=Yes (Was no)
 * Armor=Heavy (Was wood)
 * Strength=600 (Was 725, decreased to compensate for new armor type.)
 * Rate of Fire=46 (Was 120)
-* Notes: Default unit is **garbage** Vs. players of competent skill level. Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
+* Notes: Default unit is unusable Vs. players of competent skill level. Armor is now very similar to that of an EMP, which means it is not so weak vs bombers.  Rate of Fire increase (after taking into account the hard-coded animation charge time) is essentially doubled.  Goal is for it to actually be used in Pro matches and not be a worthless unit.
 
 ***
 
