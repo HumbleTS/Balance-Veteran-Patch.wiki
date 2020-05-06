@@ -179,7 +179,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
-*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are **garbage**.
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are unusable.
 
 ***
 
@@ -226,7 +226,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 ### * Balance:
 *  Damage=12 (Was 10)
 *  Range=5 (Was 4)
-*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is **garbage** Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
+*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is unusable Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
 
@@ -316,7 +316,7 @@ All maps with this patch applied, also have all cliff glitches, and other issues
 * Armour=wood (Was light)
 * CloakingSpeed=3 (Was 5)
 Turret=Yes (Was no)
-* Notes: Default unit is **garbage**.  Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
+* Notes: Default unit is unusable.  Unit health and armour type now matches that of Hover MLRS, which is a slight upgrade.  It can cloak/uncloak a little faster (So it can actually get a shot off before being pummeled).  It now can shoot-move (Q-Fire).  Taking into account that it is 400$ more expensive than a titan and requires a Tech Center to make, it was buffed to hopefully make it more usable in Pro matches.  Default unit was almost never used in any real games unless 'trolling'.
 
 ***
 
@@ -403,7 +403,7 @@ Turret=Yes (Was no)
 #  ![Laser Fence Post](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/lasricon.jpg)
 ### * Balance:
 *  Adjacent=5 (Was 3)
-*  Notes: Default unit is **garbage** and worthless in high speed games Vs. decent players. Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in certain situations.
+*  Notes: Default unit is unusable and worthless in high speed games Vs. decent players. Can now be placed a little further away from buildings with goal of possibly being actually used in Pro matches in certain situations.
 
 ***
 
@@ -416,7 +416,7 @@ Turret=Yes (Was no)
 ### * Balance:
 *  DeployTime=0.022 (Was 0.044)
 *  GateCloseDelay=0.044 (Was .2)
-*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are **garbage**.
+*  Notes: Gates now open and close faster.  Goal is to make them more usable in Pro matches.  Default gates are unusable.
 
 ***
 
