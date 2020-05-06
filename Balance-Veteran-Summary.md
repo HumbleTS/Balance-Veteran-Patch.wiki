@@ -233,7 +233,7 @@ None (Disruptor already very strong unit, and also the NOD devil tongue is unabl
 ### * Balance:
 *  Damage=12 (Was 10)
 *  Range=5 (Was 4)
-*  Notes: Unit is never used in Pro matches due to it not being anywhere near the cost.  Default unit is unusable Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
+*  Notes: Unit is never used in Pro matches due to it not being worth anywhere near the cost.  Default unit is unusable Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
 
 ***
 
