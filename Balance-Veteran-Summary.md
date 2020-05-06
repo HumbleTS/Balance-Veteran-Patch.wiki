@@ -1,6 +1,6 @@
 # ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.49
 
-Units must kill 3.5x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 7x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were insanely overpowered (star disruptor), or had upgrades that did not suit the unit.
+Units must kill 3.5x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 7x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were overpowered (star disruptor exploding like multiple harv bombs), or had upgrades that did not seem to suit the unit.
 
 All maps with this patch applied, also have all cliff glitches, and other issues fixed as well.
 
