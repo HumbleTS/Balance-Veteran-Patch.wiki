@@ -4,7 +4,7 @@
 Author=Humble/Skylegend/Xme/NME/Mola/Cambria/Trooper/Black/Etc./Etc.
 Website=https://github.com/HumbleTS/Balance-Veteran-Patch/wiki/Balance-Veteran-Summary
 
-; List of changes for Veteran & Balance Patch 2.48
+; List of changes for Veteran & Balance Patch 2.50
 
 
 [General]
@@ -325,8 +325,7 @@ Range=4.5			; was 2.83
 
 ; Cyborg's Vulcan cannon
 [Vulcan3]
-Damage=13			; increased damage from 10 to 13
-Range=4.25			; increased default weapon range from 4 to 4.25 to be superior to Light Infantry and effective in Infantry fights
+Damage=11			; increased damage from 10 to 11
 
 
 ; Wolverine Cannon		; improved Wolverine weapon to be slightly higher damage and utilize burst mode
