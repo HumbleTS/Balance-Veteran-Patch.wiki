@@ -1,4 +1,4 @@
-# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.49
+# ![Veteran](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/veteran.jpg)Veteran![Balance](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/balance.jpg)Balance![Patch](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/bangaid.jpg)Patch 2.50
 
 Units must kill 3.5x their cost value to get each upgrade.  There are a total of two upgrades per unit.  So, a unit must kill 7x of its value to get both upgrades (star).  The default upgrade cost was 10x and most units either had no upgrades, were overpowered (star disruptor exploding like multiple harv bombs), or had upgrades that did not seem to suit the unit.
 
@@ -231,9 +231,8 @@ None (Disruptor already very strong unit, and also the NOD devil tongue is unabl
 ### * Veteran: None 
 (Early game infantry rushes can be game changing as they already are, so upgrades were left out to minimize the chance of them affecting early game even more).
 ### * Balance:
-*  Damage=12 (Was 10)
-*  Range=5 (Was 4)
-*  Notes: Unit is never used in Pro matches due to it not being worth anywhere near the cost.  Default unit is unusable Vs. even decently skilled players. Increased Damage and Range to make it at least worth its cost and worth making one or two in a real game.
+*  Damage=11 (Was 10)
+*  Notes: Unit is never used in Pro matches due to it not being worth anywhere near the cost.  Default unit is unusable Vs. even decently skilled players. Increased Damage a tiny bit to make it at least worth its cost and worth making one or two in a real game.  They are still only really usable on small and mid-sized maps in combination with a harvester bomb.
 
 ***
 
