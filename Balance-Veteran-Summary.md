@@ -331,7 +331,7 @@ None (Disruptor already very strong unit, and also the NOD devil tongue is unabl
 
 ## Subterranean APC:
 #  ![Subterranean APC](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/sapcicon.jpg)
-
+*  ![Stripes](https://github.com/HumbleTS/Balance-Veteran-Patch/blob/master/pips.png)No Veteran Upgrades
 ***
 
 
